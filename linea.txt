@@ -1,2 +1,6 @@
 Linea base del proyecto
+<<<<<<< HEAD
 cambio rama 001
+=======
+cambio rama 002
+>>>>>>> fac/i20233tn058-002
